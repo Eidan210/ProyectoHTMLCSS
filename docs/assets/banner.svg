@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-labelledby="t d">
+  <title id="t">CostEstimater</title>
+  <desc id="d">Portada del proyecto CostEstimater: Estimador de costos de software · versión de desarrollo</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#082f49"/>
+      <stop offset="0.55" stop-color="#0369a1"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1000" height="260" rx="20"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .float { animation: float 6s ease-in-out infinite; }
+    .rise { animation: rise 8s ease-in-out infinite; }
+    .rise.b { animation-delay: -3s; }
+    .rise.c { animation-delay: -5s; }
+    .blink { animation: blink 2.4s ease-in-out infinite; }
+    .sway { transform-box: fill-box; transform-origin: 50% 0%; animation: sway 5s ease-in-out infinite; }
+    .spin { transform-box: fill-box; transform-origin: 50% 50%; animation: spin 14s linear infinite; }
+    .spin.r { animation-direction: reverse; animation-duration: 9s; }
+    .dash { animation: dash 3.2s ease-in-out infinite; }
+    .dash.b { animation-delay: -1s; }
+    .dash.c { animation-delay: -2s; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    @keyframes rise { 0%, 100% { transform: translateY(0); opacity: .35; } 50% { transform: translateY(-14px); opacity: .85; } }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+    @keyframes sway { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes dash { 0%, 100% { transform: translateX(0); opacity: .4; } 50% { transform: translateX(26px); opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .float, .rise, .blink, .sway, .spin, .dash { animation: none; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="260" fill="url(#bg)"/>
+    <circle cx="880" cy="40" r="180" fill="#ffffff" opacity=".06"/>
+    <circle cx="960" cy="240" r="130" fill="#ffffff" opacity=".06"/>
+    <path d="M0 230 C200 190 380 260 600 222 S880 200 1000 232 V260 H0 Z" fill="#041b2a" opacity=".35"/>
+
+    <circle class="rise" cx="640" cy="60" r="5" fill="#bae6fd"/>
+    <circle class="rise b" cx="716" cy="196" r="4" fill="#bae6fd"/>
+    <circle class="rise c" cx="600" cy="170" r="3" fill="#bae6fd"/>
+
+    <g transform="translate(850 130)">
+      <g class="float"><rect x="-115" y="-80" width="230" height="160" rx="16" fill="#ffffff" fill-opacity=".12" stroke="#bae6fd" stroke-width="3"/><path d="M-115 -52 H115" stroke="#bae6fd" stroke-width="2" opacity=".6"/><circle cx="-95" cy="-66" r="5" fill="#bae6fd"/><circle cx="-79" cy="-66" r="5" fill="#bae6fd" opacity=".7"/><circle cx="-63" cy="-66" r="5" fill="#bae6fd" opacity=".45"/><rect x="-95" y="-36" width="110" height="14" rx="7" fill="#ffffff" opacity=".85"/><rect x="-95" y="-12" width="150" height="8" rx="4" fill="#bae6fd" opacity=".5"/><rect x="-95" y="18" width="56" height="46" rx="8" fill="#bae6fd" opacity=".45"/><rect x="-31" y="18" width="56" height="46" rx="8" fill="#bae6fd" opacity=".3"/><rect x="33" y="18" width="56" height="46" rx="8" fill="#bae6fd" opacity=".2"/></g>
+    </g>
+
+    <text x="56" y="78" fill="#bae6fd" font-size="17" font-weight="600" letter-spacing="4">HTML5 · CSS3</text>
+    <text x="54" y="146" fill="#ffffff" font-size="60" font-weight="800">CostEstimater</text>
+    <text x="56" y="186" fill="#ffffff" fill-opacity=".9" font-size="22">Estimador de costos de software · versión de desarrollo</text>
+  </g>
+</svg>

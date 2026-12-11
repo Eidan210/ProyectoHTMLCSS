@@ -1,14 +1,35 @@
-# CostEstimater — estimador de costos de software (HTML y CSS)
+<div align="center">
+
+<a href="https://eidan210.github.io/portafolio-junior/">
+  <img src="docs/assets/banner.svg" alt="CostEstimater" width="100%"/>
+</a>
+
+<br/>
+
+![HTML5](https://img.shields.io/badge/HTML5-0369A1?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-responsive_·_animaciones-0369A1?style=for-the-badge&logo=css&logoColor=white)
+![Font Awesome](https://img.shields.io/badge/Font_Awesome-iconos-0369A1?style=for-the-badge&logo=fontawesome&logoColor=white)
+![Git](https://img.shields.io/badge/Git-ramas_+_7_PRs-0369A1?style=for-the-badge&logo=git&logoColor=white)
+
+**Estimador de costos de software hecho solo con HTML y CSS.**<br/>
+Una rama y un pull request por cada pantalla.
+
+[El problema](#el-problema) ·
+[Tecnologías](#tecnologías) ·
+[Funciones clave](#funciones-clave) ·
+[Evidencias](#evidencias) ·
+[Instalación y uso](#instalación-y-uso) ·
+[Aprendizajes](#aprendizajes)
+
+</div>
+
+---
+
+## Sobre el proyecto
 
 Sitio web de 4 pantallas, hecho solo con **HTML5** y **CSS3**, que presenta un estimador de costos para proyectos de software. Recorre la bienvenida, un cuestionario de plataforma, el desglose de costos por fase y un formulario de contacto. Es un ejercicio de maquetación: los costos son de ejemplo y no hay lógica de cálculo.
 
 Este repositorio es la **versión de desarrollo**, construida con una rama y un pull request por pantalla. La variante entregada como examen está en [`Examenhtml`](https://github.com/Eidan210/Examenhtml).
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-responsive_·_animaciones-1572B6?style=flat-square&logo=css&logoColor=white)
-![Font Awesome](https://img.shields.io/badge/Font_Awesome-iconos-528DD7?style=flat-square&logo=fontawesome&logoColor=white)
-![Git](https://img.shields.io/badge/Git-ramas_+_7_PRs-F05032?style=flat-square&logo=git&logoColor=white)
-![Último commit](https://img.shields.io/github/last-commit/Eidan210/ProyectoHTMLCSS?style=flat-square&label=último%20commit)
 
 ![Pantalla de bienvenida de CostEstimater](docs/inicio.webp)
 
@@ -99,6 +120,7 @@ ProyectoHTMLCSS/
 - **Diseño responsive** con Flexbox, Grid y `@media`, y animaciones de entrada con `@keyframes`.
 - **Trabajar con ramas y pull requests:** una funcionalidad por rama, integraciones revisables y commits que explican el cambio.
 
----
-
-Desarrollado por **Eidan Alexander Carreño** ([@Eidan210](https://github.com/Eidan210)) · Campuslands.
+<div align="center">
+<br/>
+<sub>Desarrollado por <b>Eidan Alexander Carreño</b> (<a href="https://github.com/Eidan210">@Eidan210</a>) · Campuslands · <a href="https://eidan210.github.io/portafolio-junior/">Ver mi portafolio</a></sub>
+</div>
